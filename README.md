@@ -39,7 +39,7 @@
   <!-- 🦉 LIVE STATUS & DYNAMIC GREETING                           -->
   <!-- ============================================================ -->
   <!-- DYNAMIC_GREETING:START -->
-**Good Afternoon! ☀️** &nbsp;•&nbsp; 🕒 *Current Time:* `04 December 2026, 01:05 PM IST` &nbsp;•&nbsp; 🟢 *Status:* Open for Collaboration & SDE Roles
+**Good Afternoon! ☀️** &nbsp;•&nbsp; 🕒 *Current Time:* `04 December 2026, 03:33 PM IST` &nbsp;•&nbsp; 🟢 *Status:* Open for Collaboration & SDE Roles
 <!-- DYNAMIC_GREETING:END -->
 
   <br>
@@ -310,7 +310,7 @@
       <td width="50%" valign="top">
         <h4><a href="https://github.com/krishna3163/best_shizuku_apps_for_android_no_root">📦 best_shizuku_apps_for_android_no_root</a></h4>
         <p>Curated Shizuku and no-root Android apps, wireless ADB tools, debloat utilities, p...</p>
-        <p>⭐ <b>190</b> &nbsp;|&nbsp; 🍴 <b>9</b> &nbsp;|&nbsp; 🏷️ <code>Python</code></p>
+        <p>⭐ <b>191</b> &nbsp;|&nbsp; 🍴 <b>9</b> &nbsp;|&nbsp; 🏷️ <code>Python</code></p>
       </td>
       <td width="50%" valign="top">
         <h4><a href="https://github.com/krishna3163/OmniShizuku">📦 OmniShizuku</a></h4>
@@ -413,33 +413,33 @@
       <th align="center" width="12%">Date</th>
     </tr>
     <tr>
-      <td align="left">🔨 Pushed <b>1 commit(s)</b></td>
-      <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
-      <td align="left"><i>Update codebase</i></td>
-      <td align="center"><code>2026-12-01</code></td>
-    </tr>
-    <tr>
-      <td align="left">⭐ Starred repo</td>
-      <td align="left"><a href="https://github.com/libimobiledevice/libimobiledevice"><code>libimobiledevice/libimobiledevice</code></a></td>
-      <td align="left"><i>Saved to favorites</i></td>
-      <td align="center"><code>2026-12-02</code></td>
-    </tr>
-    <tr>
-      <td align="left">⭐ Starred repo</td>
-      <td align="left"><a href="https://github.com/unvoiddd/Dolphy-app-Plugins"><code>unvoiddd/Dolphy-app-Plugins</code></a></td>
-      <td align="left"><i>Saved to favorites</i></td>
-      <td align="center"><code>2026-12-02</code></td>
-    </tr>
-    <tr>
-      <td align="left">🔨 Pushed <b>1 commit(s)</b></td>
-      <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
-      <td align="left"><i>Update codebase</i></td>
-      <td align="center"><code>2026-11-30</code></td>
-    </tr>
-    <tr>
-      <td align="left">🔀 Merged PR #104</td>
+      <td align="left">🔀 Merged PR #108</td>
       <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
       <td align="left"><i>Pull request contribution</i></td>
+      <td align="center"><code>2026-12-04</code></td>
+    </tr>
+    <tr>
+      <td align="left">🔀 Opened PR #108</td>
+      <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
+      <td align="left"><i>Pull request contribution</i></td>
+      <td align="center"><code>2026-12-04</code></td>
+    </tr>
+    <tr>
+      <td align="left">🔀 Merged PR #106</td>
+      <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
+      <td align="left"><i>Pull request contribution</i></td>
+      <td align="center"><code>2026-12-04</code></td>
+    </tr>
+    <tr>
+      <td align="left">🔀 Opened PR #106</td>
+      <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
+      <td align="left"><i>Pull request contribution</i></td>
+      <td align="center"><code>2026-12-04</code></td>
+    </tr>
+    <tr>
+      <td align="left">🔨 Pushed <b>1 commit(s)</b></td>
+      <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
+      <td align="left"><i>Update codebase</i></td>
       <td align="center"><code>2026-12-01</code></td>
     </tr>
   </table>
