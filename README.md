@@ -39,7 +39,7 @@
   <!-- 🦉 LIVE STATUS & DYNAMIC GREETING                           -->
   <!-- ============================================================ -->
   <!-- DYNAMIC_GREETING:START -->
-**Good Evening! 🌆** &nbsp;•&nbsp; 🕒 *Current Time:* `06 December 2026, 06:19 PM IST` &nbsp;•&nbsp; 🟢 *Status:* Open for Collaboration & SDE Roles
+**Late Night Coding Session! 🦉** &nbsp;•&nbsp; 🕒 *Current Time:* `06 December 2026, 10:23 PM IST` &nbsp;•&nbsp; 🟢 *Status:* Open for Collaboration & SDE Roles
 <!-- DYNAMIC_GREETING:END -->
 
   <br>
@@ -315,7 +315,7 @@
       <td width="50%" valign="top">
         <h4><a href="https://github.com/krishna3163/OmniShizuku">📦 OmniShizuku</a></h4>
         <p>An open-source Android utility for Shizuku, ADB, and Dhizuku workflows, with tools...</p>
-        <p>⭐ <b>91</b> &nbsp;|&nbsp; 🍴 <b>7</b> &nbsp;|&nbsp; 🏷️ <code>Kotlin</code></p>
+        <p>⭐ <b>93</b> &nbsp;|&nbsp; 🍴 <b>7</b> &nbsp;|&nbsp; 🏷️ <code>Kotlin</code></p>
       </td>
     </tr>
     <tr>
