@@ -39,7 +39,7 @@
   <!-- 🦉 LIVE STATUS & DYNAMIC GREETING                           -->
   <!-- ============================================================ -->
   <!-- DYNAMIC_GREETING:START -->
-**Good Morning! 🌅** &nbsp;•&nbsp; 🕒 *Current Time:* `09 December 2026, 07:13 AM IST` &nbsp;•&nbsp; 🟢 *Status:* Open for Collaboration & SDE Roles
+**Good Morning! 🌅** &nbsp;•&nbsp; 🕒 *Current Time:* `09 December 2026, 08:33 AM IST` &nbsp;•&nbsp; 🟢 *Status:* Open for Collaboration & SDE Roles
 <!-- DYNAMIC_GREETING:END -->
 
   <br>
@@ -503,6 +503,9 @@
     <a href="https://github.com/Raajj-Kumar-Sah" target="_blank" title="👥 Follower @Raajj-Kumar-Sah">
       <img src="https://avatars.githubusercontent.com/u/112543308?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@Raajj-Kumar-Sah" />
     </a>
+    <a href="https://github.com/Nobrestar21" target="_blank" title="👥 Follower @Nobrestar21">
+      <img src="https://avatars.githubusercontent.com/u/112900620?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@Nobrestar21" />
+    </a>
     <a href="https://github.com/cezali-1genc" target="_blank" title="👥 Follower @cezali-1genc">
       <img src="https://avatars.githubusercontent.com/u/118315794?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@cezali-1genc" />
     </a>
@@ -586,9 +589,6 @@
     </a>
     <a href="https://github.com/romuluskopernikus13-cell" target="_blank" title="👥 Follower @romuluskopernikus13-cell">
       <img src="https://avatars.githubusercontent.com/u/261547491?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@romuluskopernikus13-cell" />
-    </a>
-    <a href="https://github.com/piyush3109" target="_blank" title="👥 Follower @piyush3109">
-      <img src="https://avatars.githubusercontent.com/u/263565468?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@piyush3109" />
     </a>
   </p>
   <br>
