@@ -39,7 +39,7 @@
   <!-- 🦉 LIVE STATUS & DYNAMIC GREETING                           -->
   <!-- ============================================================ -->
   <!-- DYNAMIC_GREETING:START -->
-**Good Evening! 🌆** &nbsp;•&nbsp; 🕒 *Current Time:* `10 December 2026, 07:08 PM IST` &nbsp;•&nbsp; 🟢 *Status:* Open for Collaboration & SDE Roles
+**Late Night Coding Session! 🦉** &nbsp;•&nbsp; 🕒 *Current Time:* `11 December 2026, 12:38 AM IST` &nbsp;•&nbsp; 🟢 *Status:* Open for Collaboration & SDE Roles
 <!-- DYNAMIC_GREETING:END -->
 
   <br>
@@ -310,24 +310,24 @@
       <td width="50%" valign="top">
         <h4><a href="https://github.com/krishna3163/best_shizuku_apps_for_android_no_root">📦 best_shizuku_apps_for_android_no_root</a></h4>
         <p>Curated Shizuku and no-root Android apps, wireless ADB tools, debloat utilities, p...</p>
-        <p>⭐ <b>199</b> &nbsp;|&nbsp; 🍴 <b>10</b> &nbsp;|&nbsp; 🏷️ <code>Python</code></p>
+        <p>⭐ <b>200</b> &nbsp;|&nbsp; 🍴 <b>11</b> &nbsp;|&nbsp; 🏷️ <code>Python</code></p>
       </td>
       <td width="50%" valign="top">
         <h4><a href="https://github.com/krishna3163/OmniShizuku">📦 OmniShizuku</a></h4>
         <p>An open-source Android utility for Shizuku, ADB, and Dhizuku workflows, with tools...</p>
-        <p>⭐ <b>130</b> &nbsp;|&nbsp; 🍴 <b>11</b> &nbsp;|&nbsp; 🏷️ <code>Kotlin</code></p>
+        <p>⭐ <b>132</b> &nbsp;|&nbsp; 🍴 <b>11</b> &nbsp;|&nbsp; 🏷️ <code>Kotlin</code></p>
       </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
         <h4><a href="https://github.com/krishna3163/best-root-apps-for-android">📦 best-root-apps-for-android</a></h4>
         <p>Curated directory of Android root apps, Magisk, KernelSU, LSPosed modules, system ...</p>
-        <p>⭐ <b>74</b> &nbsp;|&nbsp; 🍴 <b>4</b> &nbsp;|&nbsp; 🏷️ <code>Python</code></p>
+        <p>⭐ <b>75</b> &nbsp;|&nbsp; 🍴 <b>4</b> &nbsp;|&nbsp; 🏷️ <code>Python</code></p>
       </td>
       <td width="50%" valign="top">
         <h4><a href="https://github.com/krishna3163/GooglePhoto_Alternative">📦 GooglePhoto_Alternative</a></h4>
         <p>Open source project by Krishna Kumar</p>
-        <p>⭐ <b>67</b> &nbsp;|&nbsp; 🍴 <b>1</b> &nbsp;|&nbsp; 🏷️ <code>TypeScript</code></p>
+        <p>⭐ <b>68</b> &nbsp;|&nbsp; 🍴 <b>1</b> &nbsp;|&nbsp; 🏷️ <code>TypeScript</code></p>
       </td>
     </tr>
   </table>
@@ -530,6 +530,9 @@
     <a href="https://github.com/RomanK2311" target="_blank" title="👥 Follower @RomanK2311">
       <img src="https://avatars.githubusercontent.com/u/134511491?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@RomanK2311" />
     </a>
+    <a href="https://github.com/garyk2323gmail" target="_blank" title="👥 Follower @garyk2323gmail">
+      <img src="https://avatars.githubusercontent.com/u/159414681?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@garyk2323gmail" />
+    </a>
     <a href="https://github.com/Singh-Ujjawal" target="_blank" title="👥 Follower @Singh-Ujjawal">
       <img src="https://avatars.githubusercontent.com/u/160817499?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@Singh-Ujjawal" />
     </a>
@@ -586,9 +589,6 @@
     </a>
     <a href="https://github.com/Saqquibkhan00" target="_blank" title="👥 Follower @Saqquibkhan00">
       <img src="https://avatars.githubusercontent.com/u/245874007?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@Saqquibkhan00" />
-    </a>
-    <a href="https://github.com/sky1337x-cpu" target="_blank" title="👥 Follower @sky1337x-cpu">
-      <img src="https://avatars.githubusercontent.com/u/252444278?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@sky1337x-cpu" />
     </a>
   </p>
   <br>
