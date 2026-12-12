@@ -39,7 +39,7 @@
   <!-- 🦉 LIVE STATUS & DYNAMIC GREETING                           -->
   <!-- ============================================================ -->
   <!-- DYNAMIC_GREETING:START -->
-**Good Morning! 🌅** &nbsp;•&nbsp; 🕒 *Current Time:* `12 December 2026, 06:52 AM IST` &nbsp;•&nbsp; 🟢 *Status:* Open for Collaboration & SDE Roles
+**Good Morning! 🌅** &nbsp;•&nbsp; 🕒 *Current Time:* `12 December 2026, 10:28 AM IST` &nbsp;•&nbsp; 🟢 *Status:* Open for Collaboration & SDE Roles
 <!-- DYNAMIC_GREETING:END -->
 
   <br>
@@ -315,7 +315,7 @@
       <td width="50%" valign="top">
         <h4><a href="https://github.com/krishna3163/OmniShizuku">📦 OmniShizuku</a></h4>
         <p>An open-source Android utility for Shizuku, ADB, and Dhizuku workflows, with tools...</p>
-        <p>⭐ <b>135</b> &nbsp;|&nbsp; 🍴 <b>12</b> &nbsp;|&nbsp; 🏷️ <code>Kotlin</code></p>
+        <p>⭐ <b>136</b> &nbsp;|&nbsp; 🍴 <b>12</b> &nbsp;|&nbsp; 🏷️ <code>Kotlin</code></p>
       </td>
     </tr>
     <tr>
@@ -494,6 +494,9 @@
     <a href="https://github.com/Kos-M" target="_blank" title="👥 Follower @Kos-M">
       <img src="https://avatars.githubusercontent.com/u/46938390?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@Kos-M" />
     </a>
+    <a href="https://github.com/rayhan6664" target="_blank" title="👥 Follower @rayhan6664">
+      <img src="https://avatars.githubusercontent.com/u/47170470?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@rayhan6664" />
+    </a>
     <a href="https://github.com/Immanuel9567" target="_blank" title="👥 Follower @Immanuel9567">
       <img src="https://avatars.githubusercontent.com/u/71874885?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@Immanuel9567" />
     </a>
@@ -586,9 +589,6 @@
     </a>
     <a href="https://github.com/shahidazam2020-oss" target="_blank" title="👥 Follower @shahidazam2020-oss">
       <img src="https://avatars.githubusercontent.com/u/242987063?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@shahidazam2020-oss" />
-    </a>
-    <a href="https://github.com/Saqquibkhan00" target="_blank" title="👥 Follower @Saqquibkhan00">
-      <img src="https://avatars.githubusercontent.com/u/245874007?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@Saqquibkhan00" />
     </a>
   </p>
   <br>
