@@ -39,7 +39,7 @@
   <!-- 🦉 LIVE STATUS & DYNAMIC GREETING                           -->
   <!-- ============================================================ -->
   <!-- DYNAMIC_GREETING:START -->
-**Good Evening! 🌆** &nbsp;•&nbsp; 🕒 *Current Time:* `18 December 2026, 05:40 PM IST` &nbsp;•&nbsp; 🟢 *Status:* Open for Collaboration & SDE Roles
+**Good Evening! 🌆** &nbsp;•&nbsp; 🕒 *Current Time:* `18 December 2026, 08:16 PM IST` &nbsp;•&nbsp; 🟢 *Status:* Open for Collaboration & SDE Roles
 <!-- DYNAMIC_GREETING:END -->
 
   <br>
@@ -310,7 +310,7 @@
       <td width="50%" valign="top">
         <h4><a href="https://github.com/krishna3163/best_shizuku_apps_for_android_no_root">📦 best_shizuku_apps_for_android_no_root</a></h4>
         <p>Curated Shizuku and no-root Android apps, wireless ADB tools, debloat utilities, p...</p>
-        <p>⭐ <b>210</b> &nbsp;|&nbsp; 🍴 <b>11</b> &nbsp;|&nbsp; 🏷️ <code>Python</code></p>
+        <p>⭐ <b>211</b> &nbsp;|&nbsp; 🍴 <b>11</b> &nbsp;|&nbsp; 🏷️ <code>Python</code></p>
       </td>
       <td width="50%" valign="top">
         <h4><a href="https://github.com/krishna3163/OmniShizuku">📦 OmniShizuku</a></h4>
@@ -322,12 +322,12 @@
       <td width="50%" valign="top">
         <h4><a href="https://github.com/krishna3163/best-root-apps-for-android">📦 best-root-apps-for-android</a></h4>
         <p>Curated directory of Android root apps, Magisk, KernelSU, LSPosed modules, system ...</p>
-        <p>⭐ <b>79</b> &nbsp;|&nbsp; 🍴 <b>4</b> &nbsp;|&nbsp; 🏷️ <code>Python</code></p>
+        <p>⭐ <b>80</b> &nbsp;|&nbsp; 🍴 <b>4</b> &nbsp;|&nbsp; 🏷️ <code>Python</code></p>
       </td>
       <td width="50%" valign="top">
         <h4><a href="https://github.com/krishna3163/GooglePhoto_Alternative">📦 GooglePhoto_Alternative</a></h4>
         <p>Open source project by Krishna Kumar</p>
-        <p>⭐ <b>72</b> &nbsp;|&nbsp; 🍴 <b>1</b> &nbsp;|&nbsp; 🏷️ <code>TypeScript</code></p>
+        <p>⭐ <b>73</b> &nbsp;|&nbsp; 🍴 <b>1</b> &nbsp;|&nbsp; 🏷️ <code>TypeScript</code></p>
       </td>
     </tr>
   </table>
@@ -419,25 +419,25 @@
       <td align="center"><code>2026-12-17</code></td>
     </tr>
     <tr>
-      <td align="left">🔀 Merged PR #812</td>
+      <td align="left">🔨 Pushed <b>1 commit(s)</b></td>
+      <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
+      <td align="left"><i>Update codebase</i></td>
+      <td align="center"><code>2026-12-18</code></td>
+    </tr>
+    <tr>
+      <td align="left">🔀 Opened PR #845</td>
       <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
       <td align="left"><i>Pull request contribution</i></td>
       <td align="center"><code>2026-12-18</code></td>
     </tr>
     <tr>
-      <td align="left">🔀 Merged PR #811</td>
+      <td align="left">🔀 Merged PR #841</td>
       <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
       <td align="left"><i>Pull request contribution</i></td>
       <td align="center"><code>2026-12-18</code></td>
     </tr>
     <tr>
-      <td align="left">🔀 Merged PR #765</td>
-      <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
-      <td align="left"><i>Pull request contribution</i></td>
-      <td align="center"><code>2026-12-18</code></td>
-    </tr>
-    <tr>
-      <td align="left">🔀 Unassigned PR #765</td>
+      <td align="left">🔀 Opened PR #841</td>
       <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
       <td align="left"><i>Pull request contribution</i></td>
       <td align="center"><code>2026-12-18</code></td>
@@ -563,6 +563,9 @@
     <a href="https://github.com/shivrajsingh432" target="_blank" title="👥 Follower @shivrajsingh432">
       <img src="https://avatars.githubusercontent.com/u/197873399?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@shivrajsingh432" />
     </a>
+    <a href="https://github.com/nassercc" target="_blank" title="👥 Follower @nassercc">
+      <img src="https://avatars.githubusercontent.com/u/198431238?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@nassercc" />
+    </a>
     <a href="https://github.com/Abhayvishwakarma-dev" target="_blank" title="👥 Follower @Abhayvishwakarma-dev">
       <img src="https://avatars.githubusercontent.com/u/201896162?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@Abhayvishwakarma-dev" />
     </a>
@@ -586,9 +589,6 @@
     </a>
     <a href="https://github.com/awady111" target="_blank" title="👥 Follower @awady111">
       <img src="https://avatars.githubusercontent.com/u/238270640?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@awady111" />
-    </a>
-    <a href="https://github.com/DSQ2x" target="_blank" title="👥 Follower @DSQ2x">
-      <img src="https://avatars.githubusercontent.com/u/239088141?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@DSQ2x" />
     </a>
   </p>
   <br>
