@@ -39,7 +39,7 @@
   <!-- 🦉 LIVE STATUS & DYNAMIC GREETING                           -->
   <!-- ============================================================ -->
   <!-- DYNAMIC_GREETING:START -->
-**Late Night Coding Session! 🦉** &nbsp;•&nbsp; 🕒 *Current Time:* `18 December 2026, 10:55 PM IST` &nbsp;•&nbsp; 🟢 *Status:* Open for Collaboration & SDE Roles
+**Late Night Coding Session! 🦉** &nbsp;•&nbsp; 🕒 *Current Time:* `19 December 2026, 01:52 AM IST` &nbsp;•&nbsp; 🟢 *Status:* Open for Collaboration & SDE Roles
 <!-- DYNAMIC_GREETING:END -->
 
   <br>
@@ -419,25 +419,25 @@
       <td align="center"><code>2026-12-17</code></td>
     </tr>
     <tr>
-      <td align="left">✨ Created branch</td>
-      <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
-      <td align="left"><i>New branch initialized</i></td>
-      <td align="center"><code>2026-12-17</code></td>
-    </tr>
-    <tr>
-      <td align="left">🔨 Pushed <b>1 commit(s)</b></td>
-      <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
-      <td align="left"><i>Update codebase</i></td>
-      <td align="center"><code>2026-12-18</code></td>
-    </tr>
-    <tr>
-      <td align="left">🔀 Opened PR #845</td>
+      <td align="left">🔀 Merged PR #854</td>
       <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
       <td align="left"><i>Pull request contribution</i></td>
       <td align="center"><code>2026-12-18</code></td>
     </tr>
     <tr>
-      <td align="left">🔀 Merged PR #841</td>
+      <td align="left">🔀 Opened PR #854</td>
+      <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
+      <td align="left"><i>Pull request contribution</i></td>
+      <td align="center"><code>2026-12-18</code></td>
+    </tr>
+    <tr>
+      <td align="left">✨ Created branch</td>
+      <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
+      <td align="left"><i>New branch initialized</i></td>
+      <td align="center"><code>2026-12-18</code></td>
+    </tr>
+    <tr>
+      <td align="left">🔀 Merged PR #845</td>
       <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
       <td align="left"><i>Pull request contribution</i></td>
       <td align="center"><code>2026-12-18</code></td>
@@ -542,6 +542,9 @@
     <a href="https://github.com/satkynovilgiz" target="_blank" title="👥 Follower @satkynovilgiz">
       <img src="https://avatars.githubusercontent.com/u/166935079?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@satkynovilgiz" />
     </a>
+    <a href="https://github.com/Gil-Pereira74" target="_blank" title="👥 Follower @Gil-Pereira74">
+      <img src="https://avatars.githubusercontent.com/u/183777920?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@Gil-Pereira74" />
+    </a>
     <a href="https://github.com/Jaytiwari052005" target="_blank" title="👥 Follower @Jaytiwari052005">
       <img src="https://avatars.githubusercontent.com/u/183990993?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@Jaytiwari052005" />
     </a>
@@ -586,9 +589,6 @@
     </a>
     <a href="https://github.com/bayti0946-oss" target="_blank" title="👥 Follower @bayti0946-oss">
       <img src="https://avatars.githubusercontent.com/u/233274737?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@bayti0946-oss" />
-    </a>
-    <a href="https://github.com/awady111" target="_blank" title="👥 Follower @awady111">
-      <img src="https://avatars.githubusercontent.com/u/238270640?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@awady111" />
     </a>
   </p>
   <br>
