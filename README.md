@@ -39,7 +39,7 @@
   <!-- 🦉 LIVE STATUS & DYNAMIC GREETING                           -->
   <!-- ============================================================ -->
   <!-- DYNAMIC_GREETING:START -->
-**Late Night Coding Session! 🦉** &nbsp;•&nbsp; 🕒 *Current Time:* `19 December 2026, 10:10 PM IST` &nbsp;•&nbsp; 🟢 *Status:* Open for Collaboration & SDE Roles
+**Late Night Coding Session! 🦉** &nbsp;•&nbsp; 🕒 *Current Time:* `20 December 2026, 01:06 AM IST` &nbsp;•&nbsp; 🟢 *Status:* Open for Collaboration & SDE Roles
 <!-- DYNAMIC_GREETING:END -->
 
   <br>
@@ -315,7 +315,7 @@
       <td width="50%" valign="top">
         <h4><a href="https://github.com/krishna3163/OmniShizuku">📦 OmniShizuku</a></h4>
         <p>An open-source Android utility for Shizuku, ADB, and Dhizuku workflows, with tools...</p>
-        <p>⭐ <b>170</b> &nbsp;|&nbsp; 🍴 <b>13</b> &nbsp;|&nbsp; 🏷️ <code>Kotlin</code></p>
+        <p>⭐ <b>171</b> &nbsp;|&nbsp; 🍴 <b>13</b> &nbsp;|&nbsp; 🏷️ <code>Kotlin</code></p>
       </td>
     </tr>
     <tr>
@@ -420,26 +420,26 @@
     </tr>
     <tr>
       <td align="left">🔨 Pushed <b>1 commit(s)</b></td>
-      <td align="left"><a href="https://github.com/krishna3163/OmniShizuku-Labs"><code>krishna3163/OmniShizuku-Labs</code></a></td>
+      <td align="left"><a href="https://github.com/krishna3163/Dolphy-app-Plugins"><code>krishna3163/Dolphy-app-Plugins</code></a></td>
       <td align="left"><i>Update codebase</i></td>
-      <td align="center"><code>2026-12-17</code></td>
+      <td align="center"><code>2026-12-19</code></td>
     </tr>
     <tr>
       <td align="left">🔨 Pushed <b>1 commit(s)</b></td>
       <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
       <td align="left"><i>Update codebase</i></td>
-      <td align="center"><code>2026-12-17</code></td>
+      <td align="center"><code>2026-12-19</code></td>
+    </tr>
+    <tr>
+      <td align="left">✨ Created branch</td>
+      <td align="left"><a href="https://github.com/krishna3163/Dolphy-app-Plugins"><code>krishna3163/Dolphy-app-Plugins</code></a></td>
+      <td align="left"><i>New branch initialized</i></td>
+      <td align="center"><code>2026-12-19</code></td>
     </tr>
     <tr>
       <td align="left">✨ Created branch</td>
       <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
       <td align="left"><i>New branch initialized</i></td>
-      <td align="center"><code>2026-12-17</code></td>
-    </tr>
-    <tr>
-      <td align="left">🔀 Opened PR #906</td>
-      <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
-      <td align="left"><i>Pull request contribution</i></td>
       <td align="center"><code>2026-12-19</code></td>
     </tr>
   </table>
@@ -496,6 +496,9 @@
     </a>
     <a href="https://github.com/rayhan6664" target="_blank" title="👥 Follower @rayhan6664">
       <img src="https://avatars.githubusercontent.com/u/47170470?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@rayhan6664" />
+    </a>
+    <a href="https://github.com/Gurgles" target="_blank" title="👥 Follower @Gurgles">
+      <img src="https://avatars.githubusercontent.com/u/52819254?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@Gurgles" />
     </a>
     <a href="https://github.com/gauravkvn" target="_blank" title="👥 Follower @gauravkvn">
       <img src="https://avatars.githubusercontent.com/u/65270131?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@gauravkvn" />
@@ -586,9 +589,6 @@
     </a>
     <a href="https://github.com/aldeb1228-sudo" target="_blank" title="👥 Follower @aldeb1228-sudo">
       <img src="https://avatars.githubusercontent.com/u/227179926?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@aldeb1228-sudo" />
-    </a>
-    <a href="https://github.com/pgugala0-rgb" target="_blank" title="👥 Follower @pgugala0-rgb">
-      <img src="https://avatars.githubusercontent.com/u/230488939?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@pgugala0-rgb" />
     </a>
   </p>
   <br>
