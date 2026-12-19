@@ -39,7 +39,7 @@
   <!-- 🦉 LIVE STATUS & DYNAMIC GREETING                           -->
   <!-- ============================================================ -->
   <!-- DYNAMIC_GREETING:START -->
-**Good Afternoon! ☀️** &nbsp;•&nbsp; 🕒 *Current Time:* `19 December 2026, 03:19 PM IST` &nbsp;•&nbsp; 🟢 *Status:* Open for Collaboration & SDE Roles
+**Good Evening! 🌆** &nbsp;•&nbsp; 🕒 *Current Time:* `19 December 2026, 05:08 PM IST` &nbsp;•&nbsp; 🟢 *Status:* Open for Collaboration & SDE Roles
 <!-- DYNAMIC_GREETING:END -->
 
   <br>
@@ -279,7 +279,7 @@
           <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
         </a>
         <h3><b>🧩 257 Problems Solved</b></h3>
-        <p>🏆 <b>Global Rank:</b> <code>#655,346</code></p>
+        <p>🏆 <b>Global Rank:</b> <code>#655,605</code></p>
       </td>
       <td width="65%" valign="middle">
         <p>🟢 <b>Easy:</b> <code>102</code> solved</p>
@@ -315,7 +315,7 @@
       <td width="50%" valign="top">
         <h4><a href="https://github.com/krishna3163/OmniShizuku">📦 OmniShizuku</a></h4>
         <p>An open-source Android utility for Shizuku, ADB, and Dhizuku workflows, with tools...</p>
-        <p>⭐ <b>167</b> &nbsp;|&nbsp; 🍴 <b>13</b> &nbsp;|&nbsp; 🏷️ <code>Kotlin</code></p>
+        <p>⭐ <b>169</b> &nbsp;|&nbsp; 🍴 <b>13</b> &nbsp;|&nbsp; 🏷️ <code>Kotlin</code></p>
       </td>
     </tr>
     <tr>
@@ -413,19 +413,13 @@
       <th align="center" width="12%">Date</th>
     </tr>
     <tr>
-      <td align="left">🔀 Merged PR #898</td>
+      <td align="left">✨ Created branch</td>
       <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
-      <td align="left"><i>Pull request contribution</i></td>
-      <td align="center"><code>2026-12-19</code></td>
+      <td align="left"><i>New branch initialized</i></td>
+      <td align="center"><code>2026-12-17</code></td>
     </tr>
     <tr>
-      <td align="left">🔀 Opened PR #898</td>
-      <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
-      <td align="left"><i>Pull request contribution</i></td>
-      <td align="center"><code>2026-12-19</code></td>
-    </tr>
-    <tr>
-      <td align="left">🔀 Merged PR #897</td>
+      <td align="left">🔀 Opened PR #906</td>
       <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
       <td align="left"><i>Pull request contribution</i></td>
       <td align="center"><code>2026-12-19</code></td>
@@ -441,6 +435,12 @@
       <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
       <td align="left"><i>New branch initialized</i></td>
       <td align="center"><code>2026-12-18</code></td>
+    </tr>
+    <tr>
+      <td align="left">🔀 Merged PR #898</td>
+      <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
+      <td align="left"><i>Pull request contribution</i></td>
+      <td align="center"><code>2026-12-19</code></td>
     </tr>
   </table>
 </div>
@@ -496,6 +496,9 @@
     </a>
     <a href="https://github.com/rayhan6664" target="_blank" title="👥 Follower @rayhan6664">
       <img src="https://avatars.githubusercontent.com/u/47170470?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@rayhan6664" />
+    </a>
+    <a href="https://github.com/Nlkoh" target="_blank" title="👥 Follower @Nlkoh">
+      <img src="https://avatars.githubusercontent.com/u/68163906?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@Nlkoh" />
     </a>
     <a href="https://github.com/Immanuel9567" target="_blank" title="👥 Follower @Immanuel9567">
       <img src="https://avatars.githubusercontent.com/u/71874885?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@Immanuel9567" />
@@ -586,9 +589,6 @@
     </a>
     <a href="https://github.com/jaydev55678" target="_blank" title="👥 Follower @jaydev55678">
       <img src="https://avatars.githubusercontent.com/u/231234419?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@jaydev55678" />
-    </a>
-    <a href="https://github.com/bayti0946-oss" target="_blank" title="👥 Follower @bayti0946-oss">
-      <img src="https://avatars.githubusercontent.com/u/233274737?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@bayti0946-oss" />
     </a>
   </p>
   <br>
