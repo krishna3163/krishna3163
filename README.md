@@ -16,7 +16,7 @@
 
   <!-- Dynamic Typing SVG Headline -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=700&size=24&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=950&lines=Java+Backend+Architect+%26+Microservices+Specialist;Spring+Boot+3+%2B+PostgreSQL+%2B+Stateless+REST+APIs;100%2B+LeetCode+Problems+Solved+(Optimal+DSA);Google+Gemini+AI+%26+LLM+Application+Integrator;Open-Source+Contributor+with+250%2B+Community+Stars;B.Tech+CSE+'27+@+AKTU+Lucknow;" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=700&size=24&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=950&lines=Java+Backend+Architect+%26+Microservices+Specialist;Spring+Boot+3+%2B+PostgreSQL+%2B+Stateless+REST+APIs;100%2B+LeetCode+Problems+Solved+(Optimal+DSA);Google+Gemini+AI+%26+LLM+Application+Integrator;Open-Source+Contributor+with+660%2B+Community+Stars;B.Tech+CSE+'27+@+AKTU+Lucknow;" alt="Typing SVG" />
   </a>
 
   <br>
@@ -247,11 +247,11 @@
         <br><br>
         <b>🔍 OpenDiscover &amp; Android Tooling Suite</b>
         <br>
-        <sub><code>TypeScript</code> • <code>React</code> • <code>Python Automation</code> • <code>Android Ecosystem</code></sub>
+        <sub><code>Kotlin</code> • <code>TypeScript</code> • <code>Python Automation</code> • <code>Android Ecosystem</code></sub>
         <ul align="left">
-          <li><b>Open Source Discovery:</b> Platform indexing trending developer utilities and open-source tools.</li>
-          <li><b>180+ Stars:</b> Curated ecosystem repositories (<code>best_shizuku_apps</code> <b>147★</b>, <code>best-root-apps</code> <b>40★</b>).</li>
-          <li><b>CI/CD Automation:</b> GitHub Actions workflows auto-indexing APKs and upstream releases.</li>
+          <li><b>OmniShizuku (185★):</b> Next-gen Shizuku/system-API manager with <code>shizukuCompat</code> (Hex Installer) &amp; <code>AxPlugin</code> / <code>Labs</code> ecosystem.</li>
+          <li><b>660+ Total Stars:</b> Curated ecosystem repositories (<code>best_shizuku_apps</code> <b>215★</b>, <code>best-root-apps</code> <b>82★</b>, <code>GooglePhoto_Alternative</code> <b>74★</b>).</li>
+          <li><b>CI/CD Automation:</b> GitHub Actions workflows auto-indexing APKs, plugins (<code>OmniShizuku-AxPlugin</code>, <code>Dolphy-app-Plugins</code>), and releases.</li>
           <li><b>Technical Docs:</b> Curated deep-dive guides for wireless ADB, debloating, and system permissions.</li>
         </ul>
         <a href="https://github.com/krishna3163/OpenDiscover" target="_blank"><img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Project" /></a>
@@ -372,7 +372,7 @@
 
   <!-- GitHub Official Achievements -->
   <div align="center">
-    <h3>🎖️ GitHub Official Achievements</h3>
+    <h3>🎖️ GitHub Official Achievements &amp; Latest Milestones</h3>
     <br>
     <a href="https://github.com/krishna3163?tab=achievements" target="_blank">
       <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/pull-shark-default.png" width="90" alt="Pull Shark" title="Pull Shark - Merged PRs" />
@@ -381,6 +381,15 @@
       <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/starstruck-default.png" width="90" alt="Starstruck" title="Starstruck - High Starred Repos" />
       <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/pair-extraordinaire-default.png" width="90" alt="Pair Extraordinaire" title="Pair Extraordinaire - Co-authored Commits" />
     </a>
+    <br><br>
+    <p>
+      <sub>
+        ⭐ <b>662+ Total Stars</b> across <b>83 Public Repositories</b> &nbsp;•&nbsp;
+        🚀 <b>OmniShizuku v3.0.0</b> (<code>185★</code>, <code>shizukuCompat</code> &amp; <code>AxPlugin</code>) &nbsp;•&nbsp;
+        📱 <b>best_shizuku_apps</b> (<code>215★</code>) &amp; <b>best-root-apps</b> (<code>82★</code>) &nbsp;•&nbsp;
+        🔌 <b>Dolphy-app-Plugins</b> &amp; <b>OmniShizuku-AxPlugin</b>
+      </sub>
+    </p>
   </div>
 
   <br><br>
