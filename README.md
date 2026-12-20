@@ -63,6 +63,39 @@
   <!-- ============================================================ -->
   <img src="https://raw.githubusercontent.com/krishna3163/krishna3163/main/assets/profile-3d-stats.svg" width="100%" alt="3D Profile Stats" />
 
+  <br><br>
+
+  <!-- ============================================================ -->
+  <!-- 🧊 BENTO KPI CARDS & NEOFETCH DEVELOPER SPEC                 -->
+  <!-- ============================================================ -->
+  <table width="100%">
+    <tr>
+      <td width="25%" align="center"><b>⭐ 662+</b><br><sub>Total GitHub Stars</sub></td>
+      <td width="25%" align="center"><b>📦 83</b><br><sub>Public Repositories</sub></td>
+      <td width="25%" align="center"><b>🚀 185★</b><br><sub>OmniShizuku (Kotlin)</sub></td>
+      <td width="25%" align="center"><b>📱 215★</b><br><sub>best_shizuku_apps</sub></td>
+    </tr>
+  </table>
+
+  <details>
+    <summary><b>🖥️ <code>krishna3163@github</code> — Expand Neofetch Developer Spec</b></summary>
+    <br>
+    <div align="left">
+
+```text
+krishna3163@github
+------------------
+Role       : Java Backend Architect & Android Tooling Maintainer
+Education  : B.Tech CSE '27 @ AKTU Lucknow
+Backend    : Java 17/21 • Spring Boot 3 • Microservices • PostgreSQL
+Android    : Kotlin • Shizuku/OmniShizuku • AxPlugin • ADB/Magisk
+AI / DevOps: Gemini AI • GitHub Actions CI/CD • Docker • Python
+Impact     : 662+ Stars | 83 Repos | 60+ Followers
+```
+
+    </div>
+  </details>
+
 </div>
 
 <br><br>
@@ -382,6 +415,12 @@
       <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/pair-extraordinaire-default.png" width="90" alt="Pair Extraordinaire" title="Pair Extraordinaire - Co-authored Commits" />
     </a>
     <br><br>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=krishna3163&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=krishna3163&theme=flat&no-frame=true&no-bg=true&margin-w=6&row=1" />
+      <img src="https://github-profile-trophy.vercel.app/?username=krishna3163&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" alt="GitHub Trophies" />
+    </picture>
+    <br><br>
     <p>
       <sub>
         ⭐ <b>662+ Total Stars</b> across <b>83 Public Repositories</b> &nbsp;•&nbsp;
@@ -391,6 +430,15 @@
       </sub>
     </p>
   </div>
+
+  <br><br>
+
+  <!-- Theme-Aware Live Activity Graph -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=krishna3163&theme=tokyo-night&hide_border=true&area=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=krishna3163&theme=minimal&hide_border=true&area=true" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=krishna3163&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph" />
+  </picture>
 
   <br><br>
 
