@@ -39,7 +39,7 @@
   <!-- 🦉 LIVE STATUS & DYNAMIC GREETING                           -->
   <!-- ============================================================ -->
   <!-- DYNAMIC_GREETING:START -->
-**Late Night Coding Session! 🦉** &nbsp;•&nbsp; 🕒 *Current Time:* `27 December 2026, 02:43 AM IST` &nbsp;•&nbsp; 🟢 *Status:* Open for Collaboration & SDE Roles
+**Late Night Coding Session! 🦉** &nbsp;•&nbsp; 🕒 *Current Time:* `27 December 2026, 02:59 AM IST` &nbsp;•&nbsp; 🟢 *Status:* Open for Collaboration & SDE Roles
 <!-- DYNAMIC_GREETING:END -->
 
   <br>
@@ -343,7 +343,7 @@ Impact     : 662+ Stars | 83 Repos | 60+ Followers
       <td width="50%" valign="top">
         <h4><a href="https://github.com/krishna3163/OmniShizuku">📦 OmniShizuku</a></h4>
         <p>An open-source Android utility for Shizuku, ADB, and Dhizuku workflows, with tools...</p>
-        <p>⭐ <b>224</b> &nbsp;|&nbsp; 🍴 <b>20</b> &nbsp;|&nbsp; 🏷️ <code>Kotlin</code></p>
+        <p>⭐ <b>225</b> &nbsp;|&nbsp; 🍴 <b>20</b> &nbsp;|&nbsp; 🏷️ <code>Kotlin</code></p>
       </td>
       <td width="50%" valign="top">
         <h4><a href="https://github.com/krishna3163/best_shizuku_apps_for_android_no_root">📦 best_shizuku_apps_for_android_no_root</a></h4>
@@ -557,6 +557,9 @@ Impact     : 662+ Stars | 83 Repos | 60+ Followers
     <a href="https://github.com/Gurgles" target="_blank" title="👥 Follower @Gurgles">
       <img src="https://avatars.githubusercontent.com/u/52819254?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@Gurgles" />
     </a>
+    <a href="https://github.com/abisthegod623" target="_blank" title="👥 Follower @abisthegod623">
+      <img src="https://avatars.githubusercontent.com/u/54353098?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@abisthegod623" />
+    </a>
     <a href="https://github.com/alialsarhani99" target="_blank" title="👥 Follower @alialsarhani99">
       <img src="https://avatars.githubusercontent.com/u/57859972?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@alialsarhani99" />
     </a>
@@ -643,9 +646,6 @@ Impact     : 662+ Stars | 83 Repos | 60+ Followers
     </a>
     <a href="https://github.com/nassercc" target="_blank" title="👥 Follower @nassercc">
       <img src="https://avatars.githubusercontent.com/u/198431238?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@nassercc" />
-    </a>
-    <a href="https://github.com/SabbirAhmed2989" target="_blank" title="👥 Follower @SabbirAhmed2989">
-      <img src="https://avatars.githubusercontent.com/u/201432156?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@SabbirAhmed2989" />
     </a>
   </p>
   <br>
