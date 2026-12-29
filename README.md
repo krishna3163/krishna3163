@@ -39,7 +39,7 @@
   <!-- 🦉 LIVE STATUS & DYNAMIC GREETING                           -->
   <!-- ============================================================ -->
   <!-- DYNAMIC_GREETING:START -->
-**Good Evening! 🌆** &nbsp;•&nbsp; 🕒 *Current Time:* `29 December 2026, 05:26 PM IST` &nbsp;•&nbsp; 🟢 *Status:* Open for Collaboration & SDE Roles
+**Good Evening! 🌆** &nbsp;•&nbsp; 🕒 *Current Time:* `29 December 2026, 08:11 PM IST` &nbsp;•&nbsp; 🟢 *Status:* Open for Collaboration & SDE Roles
 <!-- DYNAMIC_GREETING:END -->
 
   <br>
@@ -343,7 +343,7 @@ Impact     : 662+ Stars | 83 Repos | 60+ Followers
       <td width="50%" valign="top">
         <h4><a href="https://github.com/krishna3163/OmniShizuku">📦 OmniShizuku</a></h4>
         <p>An open-source Android utility for Shizuku, ADB, and Dhizuku workflows, with tools...</p>
-        <p>⭐ <b>249</b> &nbsp;|&nbsp; 🍴 <b>20</b> &nbsp;|&nbsp; 🏷️ <code>Kotlin</code></p>
+        <p>⭐ <b>248</b> &nbsp;|&nbsp; 🍴 <b>20</b> &nbsp;|&nbsp; 🏷️ <code>Kotlin</code></p>
       </td>
       <td width="50%" valign="top">
         <h4><a href="https://github.com/krishna3163/best_shizuku_apps_for_android_no_root">📦 best_shizuku_apps_for_android_no_root</a></h4>
@@ -470,34 +470,34 @@ Impact     : 662+ Stars | 83 Repos | 60+ Followers
       <th align="center" width="12%">Date</th>
     </tr>
     <tr>
-      <td align="left">🔀 Opened PR #1566</td>
+      <td align="left">🔨 Pushed <b>1 commit(s)</b></td>
       <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
-      <td align="left"><i>Pull request contribution</i></td>
+      <td align="left"><i>Update codebase</i></td>
       <td align="center"><code>2026-12-29</code></td>
-    </tr>
-    <tr>
-      <td align="left">🔨 Pushed <b>1 commit(s)</b></td>
-      <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
-      <td align="left"><i>Update codebase</i></td>
-      <td align="center"><code>2026-12-27</code></td>
-    </tr>
-    <tr>
-      <td align="left">🔨 Pushed <b>1 commit(s)</b></td>
-      <td align="left"><a href="https://github.com/krishna3163/best_shizuku_apps_for_android_no_root"><code>krishna3163/best_shizuku_apps_for_android_no_root</code></a></td>
-      <td align="left"><i>Update codebase</i></td>
-      <td align="center"><code>2026-12-27</code></td>
     </tr>
     <tr>
       <td align="left">✨ Created branch</td>
       <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
       <td align="left"><i>New branch initialized</i></td>
-      <td align="center"><code>2026-12-27</code></td>
+      <td align="center"><code>2026-12-29</code></td>
     </tr>
     <tr>
-      <td align="left">🔨 Pushed <b>1 commit(s)</b></td>
+      <td align="left">🔀 Merged PR #1573</td>
       <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
-      <td align="left"><i>Update codebase</i></td>
-      <td align="center"><code>2026-12-26</code></td>
+      <td align="left"><i>Pull request contribution</i></td>
+      <td align="center"><code>2026-12-29</code></td>
+    </tr>
+    <tr>
+      <td align="left">🔀 Opened PR #1573</td>
+      <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
+      <td align="left"><i>Pull request contribution</i></td>
+      <td align="center"><code>2026-12-29</code></td>
+    </tr>
+    <tr>
+      <td align="left">🔀 Opened PR #1572</td>
+      <td align="left"><a href="https://github.com/krishna3163/OmniShizuku"><code>krishna3163/OmniShizuku</code></a></td>
+      <td align="left"><i>Pull request contribution</i></td>
+      <td align="center"><code>2026-12-29</code></td>
     </tr>
   </table>
 </div>
@@ -518,10 +518,13 @@ Impact     : 662+ Stars | 83 Repos | 60+ Followers
 <div align="center">
   <p>💖 <b>A heartfelt thank you to everyone who stars my repositories, follows my journey, and supports open source!</b></p>
   <br>
-  <h4><b>⭐ Stargazers Wall of Fame (1+ Supporters)</b></h4>
+  <h4><b>⭐ Stargazers Wall of Fame (2+ Supporters)</b></h4>
   <p>
     <a href="https://github.com/Paavo00" target="_blank" title="⭐ @Paavo00 starred krishna3163">
       <img src="https://avatars.githubusercontent.com/u/44634229?v=4" width="36" height="36" style="border-radius: 50%; margin: 2px; border: 1.5px solid #FFA116;" alt="@Paavo00" />
+    </a>
+    <a href="https://github.com/Nikultimate" target="_blank" title="⭐ @Nikultimate starred krishna3163">
+      <img src="https://avatars.githubusercontent.com/u/54024634?v=4" width="36" height="36" style="border-radius: 50%; margin: 2px; border: 1.5px solid #FFA116;" alt="@Nikultimate" />
     </a>
   </p>
   <br>
@@ -562,6 +565,9 @@ Impact     : 662+ Stars | 83 Repos | 60+ Followers
     </a>
     <a href="https://github.com/Gurgles" target="_blank" title="👥 Follower @Gurgles">
       <img src="https://avatars.githubusercontent.com/u/52819254?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@Gurgles" />
+    </a>
+    <a href="https://github.com/Nikultimate" target="_blank" title="👥 Follower @Nikultimate">
+      <img src="https://avatars.githubusercontent.com/u/54024634?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@Nikultimate" />
     </a>
     <a href="https://github.com/abisthegod623" target="_blank" title="👥 Follower @abisthegod623">
       <img src="https://avatars.githubusercontent.com/u/54353098?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@abisthegod623" />
@@ -643,9 +649,6 @@ Impact     : 662+ Stars | 83 Repos | 60+ Followers
     </a>
     <a href="https://github.com/shov0n-mux" target="_blank" title="👥 Follower @shov0n-mux">
       <img src="https://avatars.githubusercontent.com/u/187907850?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@shov0n-mux" />
-    </a>
-    <a href="https://github.com/Alex17273747576777" target="_blank" title="👥 Follower @Alex17273747576777">
-      <img src="https://avatars.githubusercontent.com/u/191147158?v=4" width="50" height="50" style="border-radius: 50%; margin: 3px; border: 2px solid #8B5CF6;" alt="@Alex17273747576777" />
     </a>
   </p>
   <br>
