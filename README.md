@@ -39,7 +39,7 @@
   <!-- 🦉 LIVE STATUS & DYNAMIC GREETING                           -->
   <!-- ============================================================ -->
   <!-- DYNAMIC_GREETING:START -->
-**Late Night Coding Session! 🦉** &nbsp;•&nbsp; 🕒 *Current Time:* `01 January 2027, 04:44 AM IST` &nbsp;•&nbsp; 🟢 *Status:* Open for Collaboration & SDE Roles
+**Good Morning! 🌅** &nbsp;•&nbsp; 🕒 *Current Time:* `01 January 2027, 06:36 AM IST` &nbsp;•&nbsp; 🟢 *Status:* Open for Collaboration & SDE Roles
 <!-- DYNAMIC_GREETING:END -->
 
   <br>
@@ -52,7 +52,7 @@
   <a href="https://raw.githubusercontent.com/krishna3163/krishna3163/main/CV.pdf" target="_blank">
     <img src="https://img.shields.io/badge/Download_Resume_PDF-D14836?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
   </a>
-  <p><sub>📄 <b>File:</b> CV.pdf (88.6 KB) &nbsp;|&nbsp; 🗓️ <b>Updated:</b> December 2026 &nbsp;|&nbsp; 🔒 <b>SHA:</b> <code>68529d17</code></sub></p>
+  <p><sub>📄 <b>File:</b> CV.pdf (88.6 KB) &nbsp;|&nbsp; 🗓️ <b>Updated:</b> January 2027 &nbsp;|&nbsp; 🔒 <b>SHA:</b> <code>68529d17</code></sub></p>
 </div>
 <!-- RESUME_INFO:END -->
 
@@ -711,7 +711,7 @@ Impact     : 662+ Stars | 83 Repos | 60+ Followers
   <br><br>
 
   <!-- DAILY_QUOTE:START -->
-> *“Simplicity is prerequisite for reliability.”* — **Edsger W. Dijkstra**
+> *“First, solve the problem. Then, write the code.”* — **John Johnson**
 <!-- DAILY_QUOTE:END -->
 
   <br>
